@@ -1,0 +1,4 @@
+DECISION_SUGERIDA,cantidad_clientes,prob_default_promedio,score_promedio
+Aprobar automáticamente,2328,0.20428890479955314,795.7083333333334
+Enviar a revisión asistida,33113,0.3989740449985521,601.0243710929242
+Rechazar o solicitar garantías,26062,0.5912770312182705,408.72177883508556

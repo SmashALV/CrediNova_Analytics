@@ -1,0 +1,35 @@
+@"
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables privadas
+.env
+
+# Datos pesados
+data/raw/
+data/processed/
+
+# Mantener archivos pequeños para Power BI
+!data/dashboard/
+
+# Modelos entrenados pesados
+models/*.joblib
+models/*.pkl
+
+# Power BI pesado
+*.pbix
+
+# Archivos comprimidos o temporales
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
+"@ | Set-Content .gitignore -Encoding UTF8

@@ -1,0 +1,5 @@
+caso,valor_real,valor_predicho,cantidad
+Verdadero negativo,0,0,33547
+Falso positivo,0,1,22991
+Falso negativo,1,0,1894
+Verdadero positivo,1,1,3071
